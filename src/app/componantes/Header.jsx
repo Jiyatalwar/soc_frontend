@@ -97,7 +97,7 @@ const Header = () => {
             {/* Left Column: Hero Content */}
             <div className="flex flex-col justify-center px-6 py-8 md:px-12 md:py-16 slideInLeft">
               <h1 className=" sm:ml-15  sm:text-[70px] text-5xl font-black text-white  mb-4">
-                SOC as a Service<br/>
+                SOC as a Service binary<br/>
                 <span className='sm:font-bold  sm:text-[60px] text-white '>(SOCaaS)</span>
               </h1>
               <p className=" sm:ml-15 sm:text-3xl text-lg  text-white  font-bold mb-5 ">
